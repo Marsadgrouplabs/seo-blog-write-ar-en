@@ -1,0 +1,15 @@
+{
+  "name": "marsad-seo-blog-write-ar-en",
+  "description": "Research, plan, write or audit bilingual Arabic and English SEO blog posts.",
+  "owner": {
+    "name": "Marsad Labs",
+    "url": "https://labs.marsadgroup.co"
+  },
+  "plugins": [
+    {
+      "name": "seo-blog-write-ar-en",
+      "source": "./",
+      "description": "Research, plan, write or audit bilingual Arabic and English SEO blog posts."
+    }
+  ]
+}

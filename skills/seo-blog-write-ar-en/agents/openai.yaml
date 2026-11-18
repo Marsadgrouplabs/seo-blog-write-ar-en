@@ -1,0 +1,15 @@
+interface:
+  display_name: SEO Blog Write AR/EN
+  short_description: Research and write Arabic or English blog articles with keyword,
+    Trends, community, SERP competitor, AI-search, sourcing, metadata, schema, links,
+    disclosure, QA, and measurement workflows. Intended for editorial articles and
+    blog posts, not commercial website pages.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
